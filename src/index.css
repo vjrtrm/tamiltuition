@@ -212,7 +212,7 @@ header h1 {
   max-width: 40rem;
   margin: 2rem auto;
   padding: 2rem;
-  background: linear-gradient(180deg, #a17eda 0%, #895fc4 100%);
+  background: linear-gradient(180deg, #d2da7e 0%, #bac45f 100%);
   color: #191321;
   border-radius: 8px;
   box-shadow: 1px 1px 8px 1px rgba(0, 0, 0, 0.6);
@@ -229,7 +229,7 @@ header h1 {
   filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.6));
   border: 2px solid #3a2353;
   border-radius: 50%;
-  background: #c18cfa;
+  background: #d3fa8c;
 }
 
 #summary h2 {
